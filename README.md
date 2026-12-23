@@ -21,4 +21,4 @@ I'm an AI engineer. I build AI products in Arabic and English, from the model to
 
 Python, TypeScript, FastAPI, Django, React, Next.js, Flutter, PostgreSQL, pgvector, LangChain, LlamaIndex, PyTorch, scikit-learn and Docker.
 
-AWS Certified AI Practitioner. CAPM. B.Sc. in Software Engineering, KFUPM.
+CAPM. B.Sc. in Software Engineering, KFUPM.
