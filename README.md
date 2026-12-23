@@ -6,7 +6,7 @@ I'm an AI engineer. I build AI products in Arabic and English, from the model to
 
 ## Live now
 
-- **[Sallimhom](https://www.sallimhom.app)**: valet parking in Medina, run through WhatsApp. Guests install nothing. Django, PostgreSQL and React. [Code](https://github.com/M7mdknh/Sallimha)
+- **[Sallimhom](https://www.sallimhom.app)**: valet parking in Medina, run through WhatsApp. Guests install nothing. Django, PostgreSQL and React. The code is private.
 - **[Lahajat](https://saudi-dialects.vercel.app)**: a public dictionary of Saudi dialects, written by the people who speak them. More than 1,100 approved words. Next.js and Supabase. [Code](https://github.com/M7mdknh/Saudi-Dialects_Database)
 - **[Dhaman](https://dhaman-ai.vercel.app)**: helps a bank decide whether to issue a letter of guarantee. The code does the maths, the AI drafts the memo and a person decides. A hackathon project. [Code](https://github.com/M7mdknh/Dhaman.AI)
 
